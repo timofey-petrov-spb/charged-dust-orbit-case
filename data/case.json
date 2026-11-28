@@ -1,0 +1,77 @@
+{
+  "material": "SiO2 (silica)",
+  "grain_radius_um": 1.0,
+  "grain_density_kg_m3": 2200,
+  "initial_state_m_and_m_s": [
+    42164000.0,
+    0.0,
+    0.0,
+    -0.0,
+    3074.6662841276843,
+    0.0
+  ],
+  "initial_potential_v": 11.001246224746174,
+  "initial_azimuth_deg": 0,
+  "initial_epoch_model": "1996-05-18",
+  "radiation_pressure_efficiency": 0.7567184733570066,
+  "earth_radius_m": 6378137,
+  "duration_s": 259200,
+  "sample_interval_s": 900,
+  "method": "SciPy DOP853",
+  "equilibrium_current_quadrature_order": 512,
+  "reference_run": "tight",
+  "convergence_rerun_environment": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "archive_settings_repeat_max_position_delta_m": 1.4551915228366852e-11,
+  "runs": [
+    {
+      "id": "archive",
+      "file": "archive.csv",
+      "rtol": 1e-10,
+      "max_step_s": 600,
+      "atol_position_m": 0.0001,
+      "atol_velocity_m_s": 1e-08,
+      "source_npz_sha256": "3c36ac075ca895d4c8658334a45e8555935b417877208f9385e40e65fcb79dfa",
+      "csv_sha256": "2271c065b1abb6fe8a1b8cda1276ffcd4bde4291a46d008d07e6eeddcf82c390"
+    },
+    {
+      "id": "loose",
+      "file": "loose.csv",
+      "rtol": 1e-06,
+      "max_step_s": 7200,
+      "atol_position_m": 0.0001,
+      "atol_velocity_m_s": 1e-08,
+      "source_npz_sha256": "c339c52c22333f4411e4ca4e842685bb7b86705d5b96c91e974dc84705cc283a",
+      "csv_sha256": "7048268e517f172c006ec6e205263005be84f3310ea31c209d3a1c5a10859b55",
+      "accepted_integrator_steps": 83,
+      "rhs_evaluations": 1263
+    },
+    {
+      "id": "nominal",
+      "file": "nominal.csv",
+      "rtol": 1e-09,
+      "max_step_s": 7200,
+      "atol_position_m": 0.0001,
+      "atol_velocity_m_s": 1e-08,
+      "source_npz_sha256": "e3ba5db2cc43f0c3ac2f598af7174f53e264df39261d5737c7a6ce4e4dc0770d",
+      "csv_sha256": "a9ee147e57e39763943a59ec3a600cd849b96ebef2163240b56813355e2e4c9f",
+      "accepted_integrator_steps": 110,
+      "rhs_evaluations": 1668
+    },
+    {
+      "id": "tight",
+      "file": "tight.csv",
+      "rtol": 1e-12,
+      "max_step_s": 7200,
+      "atol_position_m": 1.0000000000000002e-06,
+      "atol_velocity_m_s": 1e-10,
+      "source_npz_sha256": "5d1be00bdec80bb4b5288ed5dc1023035265dc40e3c3123abfee92276f117305",
+      "csv_sha256": "96f2ebcdfee4b9e24ce81d555c077abd3c8b2a314290fb25a7042fd50485a56e",
+      "accepted_integrator_steps": 193,
+      "rhs_evaluations": 2913
+    }
+  ]
+}
